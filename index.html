@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore Aceh — Mosques, Coastlines, Highlands &amp; Coffee</title>
+<meta name="description" content="A travel guide concept for Aceh, Indonesia: destinations, food, search and gallery.">
+<meta name="theme-color" content="#0b3b45">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="logo" href="#top"><span>Explore</span> Aceh</a>
+    <ul class="links" id="links">
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#food">Food</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#plan">Plan a trip</a></li>
+    </ul>
+    <button class="burger" aria-label="Menu" aria-controls="links" aria-expanded="false"><span></span><span></span></button>
+  </nav>
+</header>
+
+<section class="hero">
+  <img class="hero-img" src="https://images.unsplash.com/photo-1591017683260-655b616bfb17?w=2200&q=80&auto=format&fit=crop" alt="Baiturrahman Grand Mosque in Banda Aceh with its reflecting pool" fetchpriority="high">
+  <div class="wrap hero-inner">
+    <p class="kicker">Serambi Mekkah · Northern tip of Sumatra</p>
+    <h1>Where the <em>Indian Ocean</em> meets the highlands.</h1>
+    <form class="search" id="search" role="search">
+      <label class="sr" for="q">Search destinations and food</label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search a place, dish or region — try “coffee” or “Banda Aceh”" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <p class="hint">Popular: <button data-q="mosque">mosque</button> <button data-q="beach">beach</button> <button data-q="coffee">coffee</button> <button data-q="Gayo">Gayo</button></p>
+  </div>
+  <p class="credit">Photo: Sangga Rima Roman Selia / Unsplash</p>
+</section>
+
+<section class="intro wrap">
+  <p class="lede reveal">Aceh is a province of grand mosques and quiet coastlines, of coffee grown in the cool Gayo highlands and stories of a city that rebuilt itself after 2004. Slow down — this is a place best seen over a long cup of <i>sanger</i>.</p>
+  <dl class="facts reveal">
+    <div><dt>Capital</dt><dd>Banda Aceh</dd></div>
+    <div><dt>Best months</dt><dd>Mar – Aug</dd></div>
+    <div><dt>From Jakarta</dt><dd>≈ 3 h flight</dd></div>
+    <div><dt>Dress code</dt><dd>Modest</dd></div>
+  </dl>
+</section>
+
+<section class="section wrap" id="destinations">
+  <div class="head">
+    <div><p class="eyebrow">01 — Destinations</p><h2>Places to begin</h2></div>
+    <div class="chips" role="group" aria-label="Filter by type" id="types"></div>
+  </div>
+  <p class="result" id="result" aria-live="polite"></p>
+  <div class="dest-grid" id="dest-grid"></div>
+  <div class="empty" id="empty" hidden><p>No places match “<b id="empty-q"></b>”.</p><button class="btn-line" id="clear">Clear search</button></div>
+</section>
+
+<section class="food" id="food">
+  <div class="wrap food-grid">
+    <div class="food-media reveal">
+      <figure><img src="https://images.unsplash.com/photo-1670356788165-80f1812a28d1?w=900&q=80&auto=format&fit=crop" alt="Sanger coffee served in a traditional cup" loading="lazy"><figcaption>Sanger — photo: Umar ben / Unsplash</figcaption></figure>
+    </div>
+    <div>
+      <p class="eyebrow light">02 — Food</p>
+      <h2>A table worth the trip</h2>
+      <p class="food-intro">Acehnese cooking is rich with spice routes: cardamom, star anise and curry leaves meet coconut and fresh seafood.</p>
+      <ul class="menu" id="menu"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="wrap head"><div><p class="eyebrow">03 — Gallery</p><h2>Seen in Aceh</h2></div><div class="g-nav"><button aria-label="Scroll gallery left" data-dir="-1">←</button><button aria-label="Scroll gallery right" data-dir="1">→</button></div></div>
+  <div class="strip" id="strip" tabindex="0" aria-label="Photo gallery, scroll horizontally"></div>
+</section>
+
+<section class="section wrap plan" id="plan">
+  <div><p class="eyebrow">04 — Plan a trip</p><h2>Good to know before you go</h2></div>
+  <ol class="tips">
+    <li><b>Dress respectfully.</b> Shoulders and knees covered in public; women visiting mosques should bring a headscarf.</li>
+    <li><b>Mind prayer times.</b> Many shops pause for prayers, especially at Friday midday.</li>
+    <li><b>Island hopping.</b> Ferries to Sabang leave from Ulee Lheue port; check the schedule a day before.</li>
+    <li><b>Cash helps.</b> Coffee shops and small warung often prefer cash or QRIS.</li>
+  </ol>
+  <div class="plan-cta">
+    <h3>Save places to your trip</h3>
+    <p>Tap the ♡ on any destination. Your list is kept in this browser.</p>
+    <div id="saved" class="saved"></div>
+  </div>
+</section>
+
+<footer class="foot"><div class="wrap">
+  <a class="logo" href="#top"><span>Explore</span> Aceh</a>
+  <p>A travel-guide concept by Rizkan Aziz. Not an official tourism website. Travel details are general and may change — check locally before you go.</p>
+  <p class="small">Photography from Unsplash under the Unsplash License — photographers are credited on each image and in the README.</p>
+</div></footer>
+
+<dialog id="modal" aria-labelledby="m-title">
+  <button class="close" aria-label="Close">✕</button>
+  <figure><img alt=""><figcaption id="m-credit"></figcaption></figure>
+  <div class="m-body">
+    <p class="eyebrow" id="m-region"></p>
+    <h2 id="m-title"></h2>
+    <p id="m-text"></p>
+    <dl class="m-facts" id="m-facts"></dl>
+    <button class="btn-save" id="m-save"></button>
+  </div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
