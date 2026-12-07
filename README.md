@@ -4,7 +4,7 @@ A travel-guide website for Aceh, Indonesia: destinations, food, search and a pho
 
 ![Screenshot](docs/desktop-01-home.png)
 
-**Live demo:** not deployed yet. GitHub Pages is planned.
+**Live demo:** [https://rizkan-jpeg.github.io/explore-aceh/](https://rizkan-jpeg.github.io/explore-aceh/)
 
 ## Features
 
@@ -24,7 +24,7 @@ HTML · CSS · vanilla JavaScript · Google Fonts (Fraunces, Manrope). There is 
 ## Run locally
 
 ```bash
-git clone https://github.com/<your-username>/explore-aceh.git
+git clone https://github.com/rizkan-jpeg/explore-aceh.git
 cd explore-aceh
 python3 -m http.server 8000
 ```
